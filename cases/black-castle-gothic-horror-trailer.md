@@ -9,7 +9,7 @@ A gothic horror trailer shows a young couple discovering a sinister legacy insid
 | Model | [Muse Video 2](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@ChrisGwinnLA](https://x.com/ChrisGwinnLA) |
-| Original post | 3.1k views · 98 likes · 9 reposts · 26 bookmarks · 14 replies (as of 2026-12-30) |
+| Original post | 5.5k views · 133 likes · 11 reposts · 40 bookmarks · 20 replies (as of 2026-12-30) |
 
 ## Output
 
