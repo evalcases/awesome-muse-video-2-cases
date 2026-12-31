@@ -23,7 +23,7 @@ Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on a
 - **[Full prompt included] Red-Ribbon Character in a Graphic Music Video** — Muse Video 2 · video-ad-mv · [View & copy prompt](https://www.evalcases.com/cases/red-ribbon-character-graphic-music-video)
 - **[Full prompt included] Long and Short Prompts for a Supplement Video** — Muse Video 2 · video-ad-mv · [View & copy prompt](https://www.evalcases.com/cases/oregano-supplement-long-and-short-prompts)
 
-## Cases (22)
+## Cases (23)
 
 <table>
 <tr>
@@ -57,6 +57,7 @@ Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on a
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gossiping-neighbor-embarrasses-herself"><img src="assets/thumbs/gossiping-neighbor-embarrasses-herself.jpg" width="200" alt="Gossiping Neighbor Embarrasses Herself"></a><br><a href="cases/gossiping-neighbor-embarrasses-herself.md">Gossiping Neighbor Embarrasses Herself</a> · 👍 62</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/paris-street-dance-from-mannequin-motion"><img src="assets/thumbs/paris-street-dance-from-mannequin-motion.jpg" width="200" alt="Selfie Fashion Dance on a Paris Street"></a><br><a href="cases/paris-street-dance-from-mannequin-motion.md">Selfie Fashion Dance on a Paris Street</a> · 👍 28<br><small>Full prompt included</small></td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/star-at-the-bottom-of-an-aquarium"><img src="assets/thumbs/star-at-the-bottom-of-an-aquarium.jpg" width="200" alt="The Star at the Bottom of an Aquarium"></a><br><a href="cases/star-at-the-bottom-of-an-aquarium.md">The Star at the Bottom of an Aquarium</a> · 👍 78</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/nighttime-selfie-outside-fitness-gym"><img src="assets/thumbs/nighttime-selfie-outside-fitness-gym.jpg" width="200" alt="Nighttime Selfie Walk Outside a Fitness Gym"></a><br><a href="cases/nighttime-selfie-outside-fitness-gym.md">Nighttime Selfie Walk Outside a Fitness Gym</a> · 👍 16<br><small>Full prompt included</small></td>
 </tr>
