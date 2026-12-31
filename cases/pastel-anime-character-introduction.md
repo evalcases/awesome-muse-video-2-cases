@@ -9,7 +9,7 @@ A 10-second character video animates a single illustration amid pastel clouds, s
 | Model | [Muse Video 2](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@yoshi_na04](https://x.com/yoshi_na04) |
-| Original post | 8.8k views · 180 likes · 35 reposts · 79 bookmarks · 8 replies (as of 2026-12-30) |
+| Original post | 10k views · 206 likes · 40 reposts · 83 bookmarks · 10 replies (as of 2026-12-31) |
 
 ## Prompt
 

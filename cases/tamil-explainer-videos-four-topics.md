@@ -9,7 +9,7 @@ Four realistic text-to-video clips explain everyday topics in regional Tamil.
 | Model | [Muse Video 2](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@abulu8](https://x.com/abulu8) |
-| Original post | 29k views · 263 likes · 36 reposts · 341 bookmarks · 42 replies (as of 2026-12-30) |
+| Original post | 29k views · 266 likes · 36 reposts · 341 bookmarks · 44 replies (as of 2026-12-31) |
 
 ## Prompt
 

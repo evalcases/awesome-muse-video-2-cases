@@ -9,7 +9,7 @@ Two video models generate a snowy Christmas night scene with decorated cabins fr
 | Models | [HappyWan](https://github.com/evalcases/awesome-happywan-cases) vs [Muse Video 2](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-scenery](https://www.evalcases.com/categories/video-scenery) |
 | Author | [@iamahmedfaraz66](https://x.com/iamahmedfaraz66) |
-| Original post | 5.2k views · 42 likes · 19 reposts · 2 bookmarks · 25 replies (as of 2026-12-30) |
+| Original post | 5.2k views · 43 likes · 19 reposts · 2 bookmarks · 25 replies (as of 2026-12-31) |
 
 ## Side-by-side output
 

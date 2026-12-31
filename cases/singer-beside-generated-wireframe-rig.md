@@ -9,7 +9,7 @@ A woman sings in a bedroom below a matching AI-generated animation of her as a c
 | Model | [Muse Video 2](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@vexkern](https://x.com/vexkern) |
-| Original post | 27k views · 329 likes · 29 reposts · 479 bookmarks · 28 replies (as of 2026-12-30) |
+| Original post | 28k views · 332 likes · 29 reposts · 485 bookmarks · 28 replies (as of 2026-12-31) |
 
 ## Output
 

@@ -9,7 +9,7 @@ An animated music video follows a girl who meets friends and learns to sing for 
 | Model | [Muse Video 2](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@23AIart](https://x.com/23AIart) |
-| Original post | 4k views · 69 likes · 32 reposts · 3 bookmarks · 6 replies (as of 2026-12-30) |
+| Original post | 4.5k views · 78 likes · 33 reposts · 3 bookmarks · 7 replies (as of 2026-12-31) |
 
 ## Output
 
