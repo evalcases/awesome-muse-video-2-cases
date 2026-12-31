@@ -9,7 +9,7 @@ A three-shot cinematic view moves from a snow-covered roof ornament to the Hall 
 | Model | [Muse Video 2](../README.md) |
 | Category | [video-scenery](https://www.evalcases.com/categories/video-scenery) |
 | Author | [@du_zt523523523](https://x.com/du_zt523523523) |
-| Original post | 12k views · 113 likes · 7 reposts · 84 bookmarks · 18 replies (as of 2026-12-30) |
+| Original post | 12k views · 115 likes · 7 reposts · 83 bookmarks · 19 replies (as of 2026-12-31) |
 
 ## Prompt
 

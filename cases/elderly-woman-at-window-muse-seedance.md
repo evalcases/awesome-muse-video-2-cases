@@ -9,7 +9,7 @@ Two separate videos generated from the same prompt show an elderly woman leaning
 | Model | [Muse Video 2](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@He_Lennn](https://x.com/He_Lennn) |
-| Original post | 5.5k views · 91 likes · 12 reposts · 28 bookmarks · 38 replies (as of 2026-12-30) |
+| Original post | 5.6k views · 91 likes · 12 reposts · 28 bookmarks · 38 replies (as of 2026-12-31) |
 
 ## Prompt
 

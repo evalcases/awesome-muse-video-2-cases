@@ -9,7 +9,7 @@ Muse Video 2 replaces the woman lying on a pillow with a different AI character 
 | Model | [Muse Video 2](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@MdHamid_10](https://x.com/MdHamid_10) |
-| Original post | 5.6k views · 40 likes · 2 reposts · 52 bookmarks · 1 replies (as of 2026-12-30) |
+| Original post | 6k views · 40 likes · 2 reposts · 53 bookmarks · 1 replies (as of 2026-12-31) |
 
 ## Prompt
 
