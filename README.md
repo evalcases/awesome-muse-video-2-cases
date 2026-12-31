@@ -23,7 +23,7 @@ Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on a
 - **[Full prompt included] Red-Ribbon Character in a Graphic Music Video** — Muse Video 2 · video-ad-mv · [View & copy prompt](https://www.evalcases.com/cases/red-ribbon-character-graphic-music-video)
 - **[Full prompt included] Long and Short Prompts for a Supplement Video** — Muse Video 2 · video-ad-mv · [View & copy prompt](https://www.evalcases.com/cases/oregano-supplement-long-and-short-prompts)
 
-## Cases (20)
+## Cases (22)
 
 <table>
 <tr>
@@ -40,25 +40,29 @@ Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on a
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/red-ribbon-character-graphic-music-video"><img src="assets/thumbs/red-ribbon-character-graphic-music-video.jpg" width="200" alt="Red-Ribbon Character in a Graphic Music Video"></a><br><a href="cases/red-ribbon-character-graphic-music-video.md">Red-Ribbon Character in a Graphic Music Video</a> · 👍 162<br><small>Full prompt included</small></td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/woman-explains-metabolism-on-whiteboard"><img src="assets/thumbs/woman-explains-metabolism-on-whiteboard.jpg" width="200" alt="Woman Explains Metabolism on a Whiteboard"></a><br><a href="cases/woman-explains-metabolism-on-whiteboard.md">Woman Explains Metabolism on a Whiteboard</a> · 👍 112</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/oregano-supplement-long-and-short-prompts"><img src="assets/thumbs/oregano-supplement-long-and-short-prompts.jpg" width="200" alt="Long and Short Prompts for a Supplement Video"></a><br><a href="cases/oregano-supplement-long-and-short-prompts.md">Long and Short Prompts for a Supplement Video</a> · 👍 114<br><small>Full prompt included</small></td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pastel-anime-character-introduction"><img src="assets/thumbs/pastel-anime-character-introduction.jpg" width="200" alt="Pastel Anime Character Introduction Video"></a><br><a href="cases/pastel-anime-character-introduction.md">Pastel Anime Character Introduction Video</a> · 👍 206<br><small>Full prompt included</small></td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/snowy-morning-over-forbidden-city"><img src="assets/thumbs/snowy-morning-over-forbidden-city.jpg" width="200" alt="Snowy Morning Views of the Forbidden City"></a><br><a href="cases/snowy-morning-over-forbidden-city.md">Snowy Morning Views of the Forbidden City</a> · 👍 113<br><small>Full prompt included</small></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/snowy-morning-over-forbidden-city"><img src="assets/thumbs/snowy-morning-over-forbidden-city.jpg" width="200" alt="Snowy Morning Views of the Forbidden City"></a><br><a href="cases/snowy-morning-over-forbidden-city.md">Snowy Morning Views of the Forbidden City</a> · 👍 113<br><small>Full prompt included</small></td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/cinematic-kyoto-travel-film"><img src="assets/thumbs/cinematic-kyoto-travel-film.jpg" width="200" alt="Cinematic Travel Film Through Kyoto"></a><br><a href="cases/cinematic-kyoto-travel-film.md">Cinematic Travel Film Through Kyoto</a> · 👍 130</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/bedroom-loungewear-to-evening-outfit"><img src="assets/thumbs/bedroom-loungewear-to-evening-outfit.jpg" width="200" alt="Bedroom Outfit Change from Loungewear to Evening Wear"></a><br><a href="cases/bedroom-loungewear-to-evening-outfit.md">Bedroom Outfit Change from Loungewear to Evening Wear</a> · 👍 66<br><small>Full prompt included</small></td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/black-castle-gothic-horror-trailer"><img src="assets/thumbs/black-castle-gothic-horror-trailer.jpg" width="200" alt="Young Couple Encounters a Monster at Black Castle"></a><br><a href="cases/black-castle-gothic-horror-trailer.md">Young Couple Encounters a Monster at Black Castle</a> · 👍 133</td>
+</tr>
+<tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/bedroom-doorway-sweatpants-dance"><img src="assets/thumbs/bedroom-doorway-sweatpants-dance.jpg" width="200" alt="Nineteen-Second Dance Beside a Bedroom Door"></a><br><a href="cases/bedroom-doorway-sweatpants-dance.md">Nineteen-Second Dance Beside a Bedroom Door</a> · 👍 37<br><small>Full prompt included</small></td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/elderly-woman-at-window-muse-seedance"><img src="assets/thumbs/elderly-woman-at-window-muse-seedance.jpg" width="200" alt="Elderly Woman Talks from Her Window"></a><br><a href="cases/elderly-woman-at-window-muse-seedance.md">Elderly Woman Talks from Her Window</a> · 👍 91<br><small>Full prompt included</small></td>
-</tr>
-<tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/bedside-character-swap-muse-video"><img src="assets/thumbs/bedside-character-swap-muse-video.jpg" width="200" alt="Character Swap Preserves Bedside Expressions"></a><br><a href="cases/bedside-character-swap-muse-video.md">Character Swap Preserves Bedside Expressions</a> · 👍 40<br><small>Full prompt included</small></td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/gossiping-neighbor-embarrasses-herself"><img src="assets/thumbs/gossiping-neighbor-embarrasses-herself.jpg" width="200" alt="Gossiping Neighbor Embarrasses Herself"></a><br><a href="cases/gossiping-neighbor-embarrasses-herself.md">Gossiping Neighbor Embarrasses Herself</a> · 👍 62</td>
+</tr>
+<tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/star-at-the-bottom-of-an-aquarium"><img src="assets/thumbs/star-at-the-bottom-of-an-aquarium.jpg" width="200" alt="The Star at the Bottom of an Aquarium"></a><br><a href="cases/star-at-the-bottom-of-an-aquarium.md">The Star at the Bottom of an Aquarium</a> · 👍 78</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/nighttime-selfie-outside-fitness-gym"><img src="assets/thumbs/nighttime-selfie-outside-fitness-gym.jpg" width="200" alt="Nighttime Selfie Walk Outside a Fitness Gym"></a><br><a href="cases/nighttime-selfie-outside-fitness-gym.md">Nighttime Selfie Walk Outside a Fitness Gym</a> · 👍 16<br><small>Full prompt included</small></td>
 </tr>
 </table>
 
-## Comparisons (6)
+## Comparisons (7)
 
 Muse Video 2 side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -72,6 +76,7 @@ Muse Video 2 side by side with other models. Each comparison also appears in the
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/six-models-couple-eating-pizza"><img src="assets/thumbs/six-models-couple-eating-pizza.jpg" width="200" alt="Couple Eats Pizza Together on a Couch"></a><br><a href="comparisons/six-models-couple-eating-pizza.md">Couple Eats Pizza Together on a Couch</a> · 👍 92</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/snowy-christmas-cabin-night"><img src="assets/thumbs/snowy-christmas-cabin-night.jpg" width="200" alt="Snowy Christmas Cabin Night Comparison"></a><br><a href="comparisons/snowy-christmas-cabin-night.md">Snowy Christmas Cabin Night Comparison</a> · 👍 43</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/two-models-cinematic-seaside-train-station"><img src="assets/thumbs/two-models-cinematic-seaside-train-station.jpg" width="200" alt="Two Video Models Render a Seaside Train Station"></a><br><a href="comparisons/two-models-cinematic-seaside-train-station.md">Two Video Models Render a Seaside Train Station</a> · 👍 15</td>
 </tr>
 </table>
 
