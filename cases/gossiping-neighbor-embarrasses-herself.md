@@ -9,7 +9,7 @@ An Indonesian comedy short in which a neighbor's habit of gossiping ends in her 
 | Model | [Muse Video 2](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@sympannse](https://x.com/sympannse) |
-| Original post | 21k views · 62 likes · 3 reposts · 28 bookmarks · 1 replies (as of 2026-12-31) |
+| Original post | 26k views · 81 likes · 5 reposts · 33 bookmarks · 2 replies (as of 2026-12-31) |
 
 ## Output
 
