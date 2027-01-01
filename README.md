@@ -23,7 +23,7 @@ Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on a
 - **[Full prompt included] Five-Outfit Fashion Transformation** — Muse Video 2 · video-ad-mv · [View & copy prompt](https://www.evalcases.com/cases/five-outfit-neon-fashion-transformation)
 - **[Full prompt included] Bedroom Outfit Change from Loungewear to Evening Wear** — Muse Video 2 · video-daily-comedy · [View & copy prompt](https://www.evalcases.com/cases/bedroom-loungewear-to-evening-outfit)
 
-## Cases (29)
+## Cases (30)
 
 <table>
 <tr>
@@ -63,12 +63,13 @@ Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on a
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/bedside-character-swap-muse-video"><img src="assets/thumbs/bedside-character-swap-muse-video.jpg" width="200" alt="Character Swap Preserves Bedside Expressions"></a><br><a href="cases/bedside-character-swap-muse-video.md">Character Swap Preserves Bedside Expressions</a> · 👍 40<br><small>Full prompt included</small></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ai-influencer-crying-in-bed-selfie"><img src="assets/thumbs/ai-influencer-crying-in-bed-selfie.jpg" width="200" alt="AI Influencer Crying in a Bedtime Selfie"></a><br><a href="cases/ai-influencer-crying-in-bed-selfie.md">AI Influencer Crying in a Bedtime Selfie</a> · 👍 26<br><small>Full prompt included</small></td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/fisheye-neon-fashion-music-video"><img src="assets/thumbs/fisheye-neon-fashion-music-video.jpg" width="200" alt="Fisheye Fashion Music Video with Neon Glitch Effects"></a><br><a href="cases/fisheye-neon-fashion-music-video.md">Fisheye Fashion Music Video with Neon Glitch Effects</a> · 👍 46<br><small>Full prompt included</small></td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/paris-street-dance-from-mannequin-motion"><img src="assets/thumbs/paris-street-dance-from-mannequin-motion.jpg" width="200" alt="Selfie Fashion Dance on a Paris Street"></a><br><a href="cases/paris-street-dance-from-mannequin-motion.md">Selfie Fashion Dance on a Paris Street</a> · 👍 28<br><small>Full prompt included</small></td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/star-at-the-bottom-of-an-aquarium"><img src="assets/thumbs/star-at-the-bottom-of-an-aquarium.jpg" width="200" alt="The Star at the Bottom of an Aquarium"></a><br><a href="cases/star-at-the-bottom-of-an-aquarium.md">The Star at the Bottom of an Aquarium</a> · 👍 84</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/handheld-bedroom-skincare-review"><img src="assets/thumbs/handheld-bedroom-skincare-review.jpg" width="200" alt="Handheld Bedroom Video of a Casual Skincare Review"></a><br><a href="cases/handheld-bedroom-skincare-review.md">Handheld Bedroom Video of a Casual Skincare Review</a> · 👍 24<br><small>Full prompt included</small></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/handheld-bedroom-skincare-review"><img src="assets/thumbs/handheld-bedroom-skincare-review.jpg" width="200" alt="Handheld Bedroom Video of a Casual Skincare Review"></a><br><a href="cases/handheld-bedroom-skincare-review.md">Handheld Bedroom Video of a Casual Skincare Review</a> · 👍 24<br><small>Full prompt included</small></td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/nighttime-selfie-outside-fitness-gym"><img src="assets/thumbs/nighttime-selfie-outside-fitness-gym.jpg" width="200" alt="Nighttime Selfie Walk Outside a Fitness Gym"></a><br><a href="cases/nighttime-selfie-outside-fitness-gym.md">Nighttime Selfie Walk Outside a Fitness Gym</a> · 👍 16<br><small>Full prompt included</small></td>
 </tr>
 </table>
