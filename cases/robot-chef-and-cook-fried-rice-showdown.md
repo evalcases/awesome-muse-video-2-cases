@@ -9,7 +9,7 @@ A robot stir-fries food over flames in a night market stall while a human cook w
 | Model | [Muse Video 2](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@yuka1027_vrc](https://x.com/yuka1027_vrc) |
-| Original post | 17k views · 382 likes · 63 reposts · 88 bookmarks · 2 replies (as of 2026-12-31) |
+| Original post | 22k views · 428 likes · 72 reposts · 102 bookmarks · 2 replies (as of 2027-01-01) |
 
 ## Output
 

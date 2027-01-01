@@ -9,7 +9,7 @@ A woman sits on her bed and demonstrates applying skincare serum in a casual fro
 | Model | [Muse Video 2](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@salbareesh](https://x.com/salbareesh) |
-| Original post | 6.6k views · 24 likes · 2 reposts · 25 bookmarks · 9 replies (as of 2026-12-31) |
+| Original post | 7.5k views · 24 likes · 2 reposts · 28 bookmarks · 11 replies (as of 2027-01-01) |
 
 ## Prompt
 

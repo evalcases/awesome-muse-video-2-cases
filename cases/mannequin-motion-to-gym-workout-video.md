@@ -9,7 +9,7 @@ A gray mannequin's movements drive a realistic gym video of a woman posing and t
 | Model | [Muse Video 2](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@jasonugc](https://x.com/jasonugc) |
-| Original post | 14k views · 168 likes · 17 reposts · 344 bookmarks · 9 replies (as of 2026-12-31) |
+| Original post | 17k views · 185 likes · 20 reposts · 388 bookmarks · 12 replies (as of 2027-01-01) |
 
 ## Prompt
 

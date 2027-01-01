@@ -9,7 +9,7 @@ A dancer moves through black, white, and cyan graphic backgrounds before the com
 | Model | [Muse Video 2](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@AyccAI](https://x.com/AyccAI) |
-| Original post | 3.5k views · 70 likes · 3 reposts · 58 bookmarks · 10 replies (as of 2026-12-31) |
+| Original post | 4.2k views · 76 likes · 4 reposts · 67 bookmarks · 9 replies (as of 2027-01-01) |
 
 ## Prompt
 

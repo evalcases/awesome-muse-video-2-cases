@@ -9,7 +9,7 @@ Fast cuts show a woman posing and dancing against vivid graphic backgrounds with
 | Model | [Muse Video 2](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@johna7k7i](https://x.com/johna7k7i) |
-| Original post | 2.1k views · 46 likes · 1 reposts · 28 bookmarks · 1 replies (as of 2026-12-31) |
+| Original post | 6k views · 130 likes · 5 reposts · 70 bookmarks · 1 replies (as of 2027-01-01) |
 
 ## Prompt
 
