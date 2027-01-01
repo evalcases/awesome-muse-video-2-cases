@@ -9,7 +9,7 @@ A fashion model changes through five outfits with glowing visual-effect transiti
 | Model | [Muse Video 2](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@songguoxiansen](https://x.com/songguoxiansen) |
-| Original post | 30k views · 287 likes · 25 reposts · 249 bookmarks · 5 replies (as of 2026-12-31) |
+| Original post | 30k views · 288 likes · 25 reposts · 249 bookmarks · 5 replies (as of 2027-01-01) |
 
 ## Prompt
 
