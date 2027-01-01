@@ -9,7 +9,7 @@ A fictional AI influencer cries in a vertical, realistic selfie video recorded w
 | Model | [Muse Video 2](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@simonecanciello](https://x.com/simonecanciello) |
-| Original post | 2.7k views · 26 likes · 1 reposts · 56 bookmarks · 5 replies (as of 2026-12-31) |
+| Original post | 8.7k views · 131 likes · 8 reposts · 208 bookmarks · 16 replies (as of 2027-01-01) |
 
 ## Prompt
 

@@ -9,7 +9,7 @@ A motion-capture-style mannequin video is transformed into a realistic video of 
 | Model | [Muse Video 2](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@simonecanciello](https://x.com/simonecanciello) |
-| Original post | 84k views · 1.3k likes · 89 reposts · 2k bookmarks · 47 replies (as of 2026-12-31) |
+| Original post | 86k views · 1.4k likes · 89 reposts · 2.1k bookmarks · 46 replies (as of 2027-01-01) |
 
 ## Prompt
 

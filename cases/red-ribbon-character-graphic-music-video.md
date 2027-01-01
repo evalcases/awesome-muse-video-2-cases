@@ -9,7 +9,7 @@ A character with a red ribbon performs in a 15-second music video generated from
 | Model | [Muse Video 2](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@AyccAI](https://x.com/AyccAI) |
-| Original post | 11k views · 162 likes · 16 reposts · 177 bookmarks · 7 replies (as of 2026-12-31) |
+| Original post | 11k views · 163 likes · 16 reposts · 179 bookmarks · 7 replies (as of 2027-01-01) |
 
 ## Prompt
 

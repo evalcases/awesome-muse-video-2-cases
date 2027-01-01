@@ -9,7 +9,7 @@ Two side-by-side product videos compare a long prompt with a shorter prompt pair
 | Model | [Muse Video 2](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@RonRauwerda](https://x.com/RonRauwerda) |
-| Original post | 11k views · 114 likes · 10 reposts · 170 bookmarks · 10 replies (as of 2026-12-31) |
+| Original post | 11k views · 115 likes · 10 reposts · 170 bookmarks · 10 replies (as of 2027-01-01) |
 
 ## Prompt
 

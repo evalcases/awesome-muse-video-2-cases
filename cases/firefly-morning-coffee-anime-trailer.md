@@ -9,7 +9,7 @@ An animated trailer for a fictional anime series shows a neighbor visiting on a 
 | Model | [Muse Video 2](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@23AIart](https://x.com/23AIart) |
-| Original post | 42k views · 973 likes · 107 reposts · 388 bookmarks · 4 replies (as of 2026-12-31) |
+| Original post | 42k views · 973 likes · 108 reposts · 388 bookmarks · 4 replies (as of 2027-01-01) |
 
 ## Output
 
